@@ -3,9 +3,7 @@ description: "Building the trust layer for agent coordination."
 baseurl: "/blog"
 url: "https://neurobloom.ai"
 
-author:
-  name: "neurobloom.ai"
-  email: "founders@neurobloom.ai"
+author: "neurobloom.ai"
 
 theme: minima
 

@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-**neurobloom.ai** builds open-source infrastructure for human–AI collaboration.
+**neurobloom.ai** builds open-source infrastructure for agent coordination.
 
 The industry is solving token delegation — a signed credential at initialization, a binary check at T=0. That is authentication dressed as trust. A snapshot.
 
@@ -12,10 +12,10 @@ We are solving trust as a continuous process. Not "was this agent authorized?" b
 
 > Safety is a moment. Trust is duration.
 
-**[PACT-AX](https://github.com/neurobloomai/pact-ax)** is the trust layer that makes agent coordination persistent, auditable, and drift-resistant. It is open-source, MIT licensed, and built to work with any agent framework.
+**[PACT-AX](https://github.com/neurobloomai/pact-ax)** is the trust layer for agent coordination. Persistent and auditable — and drift-resistant, because once you cross a trust boundary, the topology no longer protects you.
 
 This blog is where the thinking behind PACT-AX gets written down before it becomes code.
 
 ---
 
-[GitHub](https://github.com/neurobloomai) · [PACT-AX](https://github.com/neurobloomai/pact-ax) · [founders@neurobloom.ai](mailto:founders@neurobloom.ai)
+[GitHub](https://github.com/neurobloomai) &nbsp;·&nbsp; [PACT-AX](https://github.com/neurobloomai/pact-ax) &nbsp;·&nbsp; [founders@neurobloom.ai](mailto:founders@neurobloom.ai)
