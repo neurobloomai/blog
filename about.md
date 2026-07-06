@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-**neurobloom.ai** builds open-source infrastructure for agent coordination.
+**neurobloom.ai** builds the open-source trust layer for AI agent coordination.
 
 The industry is solving token delegation — a signed credential at initialization, a binary check at T=0. That is authentication dressed as trust. A snapshot.
 
